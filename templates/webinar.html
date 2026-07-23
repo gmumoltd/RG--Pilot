@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{{ json_ld | tojson(indent=2) }}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="hero-photo" style="background-image:url('{{ event.image_path }}')">
+  <div class="max-w-6xl mx-auto px-6 pt-20 pb-24">
+    <p class="eyebrow font-mono text-gold mb-5">Online Session{% if event.year %} — {{ event.year }}{% endif %}</p>
+    <h1 class="font-display font-semibold text-4xl sm:text-6xl leading-[1.05] max-w-3xl text-paper">{{ event.title }}</h1>
+    <p class="mt-6 text-lg text-paper/80 max-w-2xl leading-relaxed">{{ event.description }}</p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a href="{{ event.join_url or org.contact_url }}" class="btn btn-primary">Join / Register →</a>
+      <a href="index.html" class="btn btn-outline">← All Case Studies</a>
+    </div>
+
+    <div class="ticket mt-14 grid sm:grid-cols-2 divide-y sm:divide-y-0 max-w-xl shadow-sm bg-paper">
+      <div class="p-6">
+        <p class="eyebrow font-mono text-slate mb-1">Client</p>
+        <p class="font-display text-xl font-semibold">{{ event.client }}</p>
+      </div>
+      <div class="p-6 sm:ticket-divider">
+        <p class="eyebrow font-mono text-slate mb-1">Format</p>
+        <p class="font-display text-lg leading-snug">Livestream / Webinar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 py-20">
+  <p class="eyebrow font-mono text-ember mb-3">What We Delivered</p>
+  <h2 class="font-display font-semibold text-3xl mb-10">Scope of work</h2>
+  <div class="grid sm:grid-cols-2 gap-5">
+    {% for item in event.scope %}
+    <div class="card-scope rounded-sm p-6">
+      <p class="font-display font-semibold text-lg leading-snug">{{ item }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 pb-20">
+  <p class="eyebrow font-mono text-ember mb-3">More Case Studies</p>
+  <h2 class="font-display font-semibold text-3xl mb-10">Other work from {{ org.name }}</h2>
+  <div class="grid sm:grid-cols-3 gap-5">
+    {% for spoke in related_events %}
+    <a href="{{ spoke.slug }}.html" class="group block border hairline rounded-sm overflow-hidden hover:border-ember transition-colors bg-paper2">
+      <div class="aspect-[4/3] bg-cover bg-center" style="background-image:url('{{ spoke.image_path }}')"></div>
+      <div class="p-5">
+        <p class="eyebrow font-mono text-ember mb-2">{{ spoke.subtype }}</p>
+        <p class="font-display font-semibold text-lg leading-snug group-hover:text-ember transition-colors">{{ spoke.title }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="bg-ink text-paper">
+  <div class="max-w-6xl mx-auto px-6 py-20 text-center">
+    <p class="eyebrow font-mono text-gold mb-4">Planning an Online Session?</p>
+    <h2 class="font-display font-semibold text-3xl sm:text-4xl max-w-2xl mx-auto leading-tight">Let's produce your next webinar.</h2>
+    <a href="{{ org.contact_url }}" class="btn btn-primary mt-8">Get a Free Quote →</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,46 @@
+# Rules the utils.validator module checks every event record and
+# rendered page against before the assembler is allowed to write output.
+
+file_naming:
+  pattern: "output/{slug}.html"
+  slug_regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+
+required_event_fields:
+  - title
+  - slug
+  - subtype
+  - client
+  - location
+  - description
+  - scope
+  - image
+
+code_completeness:
+  # No stub/placeholder markers are allowed to reach output/.
+  forbidden_strings:
+    - "TODO"
+    - "lorem ipsum"
+    - "<!-- rest of code here -->"
+    - "PLACEHOLDER"
+    - "{{UNRESOLVED}}"
+
+seo:
+  require_title: true
+  require_meta_description: true
+  require_og_tags: [og:title, og:description, og:image, og:url]
+  require_twitter_card: true
+  require_json_ld: true
+  json_ld_type: "Event"
+
+images:
+  # Local file must exist under images/ (or be copied to output/assets/)
+  # before a build is considered complete — hotlinking third-party media
+  # is not allowed in production output.
+  require_local_asset: true
+  allowed_extensions: [".jpg", ".jpeg", ".png", ".webp"]
+
+honesty:
+  # Never invent facts the source data doesn't contain.
+  disallow_fabricated_dates: true
+  disallow_fabricated_venue_when_unknown: true
+  disallow_fabricated_named_individuals: true

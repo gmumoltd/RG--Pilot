@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}{{ meta.title }}{% endblock %}</title>
+<meta name="description" content="{{ meta.description }}">
+<link rel="canonical" href="{{ meta.canonical }}">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ meta.og_title }}">
+<meta property="og:description" content="{{ meta.description }}">
+<meta property="og:image" content="{{ meta.og_image }}">
+<meta property="og:url" content="{{ meta.canonical }}">
+<meta property="og:site_name" content="{{ org.name }}">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ meta.og_title }}">
+<meta name="twitter:description" content="{{ meta.description }}">
+<meta name="twitter:image" content="{{ meta.og_image }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{
+  --ink:{{ colors.ink }}; --paper:{{ colors.paper }}; --ember:{{ colors.ember }}; --ember-dark:{{ colors.ember_dark }};
+  --gold:{{ colors.gold }}; --slate:{{ colors.slate }}; --line:{{ colors.line }}; --paper-2:{{ colors.paper2 }};
+}
+*{box-sizing:border-box}
+body{background:var(--paper); color:var(--ink); font-family:'Inter',ui-sans-serif,system-ui,sans-serif;}
+.font-display{font-family:'Fraunces',Georgia,serif;}
+.font-mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
+.hairline{border-color:var(--line);}
+.bg-ink{background:var(--ink);} .text-ink{color:var(--ink);}
+.bg-paper{background:var(--paper);} .bg-paper2{background:var(--paper-2);}
+.text-ember{color:var(--ember);} .bg-ember{background:var(--ember);}
+.text-gold{color:var(--gold);} .bg-gold{background:var(--gold);}
+.text-slate{color:var(--slate);} .text-paper{color:var(--paper);}
+a.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:2px;font-weight:600;font-size:.95rem;transition:transform .18s ease, background .18s ease;}
+a.btn-primary{background:var(--ember);color:var(--paper);}
+a.btn-primary:hover{background:var(--ember-dark);transform:translateY(-2px);}
+a.btn-outline{border:1.5px solid var(--paper);color:var(--paper);}
+a.btn-outline:hover{background:var(--paper);color:var(--ink);transform:translateY(-2px);}
+.ticket{position:relative;background:var(--paper);border:1.5px dashed var(--slate);border-radius:4px;}
+.ticket::before,.ticket::after{content:"";position:absolute;width:26px;height:26px;background:var(--ink);border-radius:50%;top:50%;transform:translateY(-50%);}
+.ticket::before{left:-13px;} .ticket::after{right:-13px;}
+.ticket-divider{border-left:1.5px dashed var(--slate);}
+.hero-photo{position:relative;background-size:cover;background-position:center;}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(23,20,15,.55) 0%, rgba(23,20,15,.82) 78%, rgba(23,20,15,.95) 100%);}
+.hero-photo > *{position:relative;z-index:1;}
+.card-scope{border:1px solid var(--line);background:var(--paper-2);}
+::selection{background:var(--gold);color:var(--ink);}
+:focus-visible{outline:2.5px solid var(--ember);outline-offset:2px;}
+{% block extra_style %}{% endblock %}
+</style>
+{% block json_ld %}{% endblock %}
+</head>
+<body class="antialiased">
+<header class="bg-ink border-b border-paper/10 sticky top-0 z-40">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html"><img src="{{ org.logo }}" alt="{{ org.name }}" class="h-8 w-auto"></a>
+    <nav class="hidden sm:flex items-center gap-8 eyebrow font-mono text-paper/70">
+      <a href="index.html" class="hover:text-ember transition-colors">Case Studies</a>
+      <a href="{{ org.contact_url }}" class="hover:text-ember transition-colors">Contact</a>
+      <a href="{{ org.phone_tel }}" class="hover:text-ember transition-colors">{{ org.phone }}</a>
+    </nav>
+  </div>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer class="bg-ink text-paper">
+  <div class="max-w-6xl mx-auto px-6 py-14 grid sm:grid-cols-3 gap-10">
+    <div>
+      <img src="{{ org.logo }}" alt="{{ org.name }}" class="h-8 w-auto mb-4">
+      <p class="text-sm text-paper/60 max-w-xs">Experiential marketing, events, productions, staff engagement, and expo delivery, based in Nairobi, Kenya.</p>
+    </div>
+    <div>
+      <p class="eyebrow font-mono text-paper/50 mb-3">Contact</p>
+      <ul class="space-y-2 text-sm text-paper/70">
+        <li>{{ org.address }}</li>
+        <li><a href="{{ org.phone_tel }}" class="hover:text-ember transition-colors">{{ org.phone }}</a></li>
+        <li><a href="{{ org.contact_url }}" class="hover:text-ember transition-colors">Get a free quote →</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow font-mono text-paper/50 mb-3">Follow</p>
+      <div class="flex flex-col gap-2 text-sm">
+        {% for name, url in org.socials.items() %}
+        <a href="{{ url }}" class="text-paper/60 hover:text-ember transition-colors">{{ name }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-paper/10 py-6 text-center text-xs text-paper/40 font-mono">
+    © 2026 {{ org.name }}. All rights reserved.
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{{ json_ld | tojson(indent=2) }}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="hero-photo" style="background-image:url('{{ hero_image }}')">
+  <div class="max-w-6xl mx-auto px-6 pt-20 pb-24">
+    <p class="eyebrow font-mono text-gold mb-5">Case Studies</p>
+    <h1 class="font-display font-semibold text-4xl sm:text-6xl leading-[1.05] max-w-2xl text-paper">{{ org.tagline }}.</h1>
+    <p class="mt-6 text-lg text-paper/80 max-w-xl leading-relaxed">A look at real work — activations, expos, workshops, and community launches — produced and delivered by {{ org.name }} across Nairobi.</p>
+    <a href="{{ org.contact_url }}" class="btn btn-primary mt-8">Get a Free Quote →</a>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 py-20">
+  {% for group_name, group_events in groups.items() %}
+  <div class="mb-16">
+    <p class="eyebrow font-mono text-ember mb-2">{{ group_name }}</p>
+    <div class="grid sm:grid-cols-2 gap-5 mt-6">
+      {% for e in group_events %}
+      <a href="{{ e.slug }}.html" class="group block border hairline rounded-sm overflow-hidden hover:border-ember transition-colors bg-paper">
+        <div class="aspect-[16/10] bg-cover bg-center" style="background-image:url('{{ e.image_path }}')"></div>
+        <div class="p-7">
+          <p class="eyebrow font-mono text-ember mb-3">{{ e.client }}</p>
+          <p class="font-display font-semibold text-xl leading-snug group-hover:text-ember transition-colors">{{ e.title }}</p>
+          <p class="text-sm text-slate mt-3 leading-relaxed">{{ e.description }}</p>
+          <p class="text-sm text-ink mt-4 font-medium">{{ e.location }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

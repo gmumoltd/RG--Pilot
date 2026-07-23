@@ -1,0 +1,50 @@
+[
+  {
+    "title": "MultiChoice Content Showcase",
+    "slug": "multichoice-content-showcase",
+    "subtype": "Corporate Showcase",
+    "client": "MultiChoice / Showmax",
+    "year": "2024",
+    "location": "Nairobi, Kenya",
+    "description": "A content showcase produced for MultiChoice, covering concept, staging, and on-site production for the reveal.",
+    "scope": ["Concept Ideation", "Event Planning & Management", "Audio Visual Management", "Photography & Videography"],
+    "image": "multichoice-content-showcase-event.jpg",
+    "image_source_url": "https://redgiant.co.ke/wp-content/uploads/2024/04/multichoice-content-showcase-event.jpg"
+  },
+  {
+    "title": "DSTV For Business Expo Booth",
+    "slug": "dstv-for-business-expo-booth",
+    "subtype": "Expo",
+    "client": "DSTV",
+    "year": "2024",
+    "location": "Nairobi, Kenya",
+    "description": "Booth design and on-ground activation for DSTV's business expo presence, built to hold up across a full exhibition floor.",
+    "scope": ["Expo Booth Design & Build", "Brand Activation", "On-Site Staffing", "Photography & Videography"],
+    "image": "dstv-for-business-expo-booth.jpg",
+    "image_source_url": "https://redgiant.co.ke/wp-content/uploads/2024/08/Dstv-For-Business-Expo-booth.jpg"
+  },
+  {
+    "title": "TikTok Empower Workshop",
+    "slug": "tiktok-empower-workshop",
+    "subtype": "Corporate Workshop",
+    "client": "TikTok",
+    "year": "2024",
+    "location": "Nairobi, Kenya",
+    "description": "A hands-on workshop produced for TikTok's Empower programme, supporting creators with production and media coverage on the day.",
+    "scope": ["Concept Ideation", "PR & Media Relations", "Workshop Production", "Photography & Videography"],
+    "image": "tiktok-empower-workshop-event.jpg",
+    "image_source_url": "https://redgiant.co.ke/wp-content/uploads/2024/03/tiktok-empower-workshop-event.jpg"
+  },
+  {
+    "title": "Nairobi County Early Childhood Development Programme Launch",
+    "slug": "nairobi-county-ecd-programme-launch",
+    "subtype": "Community Launch",
+    "client": "Nairobi County Government",
+    "year": null,
+    "location": "Nairobi, Kenya",
+    "description": "Planning and on-ground delivery for the county's Early Childhood Development programme launch, reaching families across the community.",
+    "scope": ["Event Planning & Management", "PR & Media Relations", "Photography & Videography"],
+    "image": "nairobi-county-ecd-launch.jpeg",
+    "image_source_url": "https://redgiant.co.ke/wp-content/uploads/Nairobi-County-ECD-Launcg-2.jpeg"
+  }
+]

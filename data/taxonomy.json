@@ -1,0 +1,11 @@
+{
+  "subtypes": {
+    "Corporate Showcase": { "template": "conference.html", "group": "Corporate Events" },
+    "Expo":                { "template": "conference.html", "group": "Corporate Events" },
+    "Corporate Workshop":  { "template": "conference.html", "group": "Corporate Events" },
+    "Community Launch":    { "template": "conference.html", "group": "Community & Public Sector" },
+    "Webinar":             { "template": "webinar.html",    "group": "Online Sessions" },
+    "Concert":             { "template": "concert.html",    "group": "Live & Entertainment" }
+  },
+  "notes": "webinar.html and concert.html are ready for future events of those types; nothing in data/events.json currently uses them since Red Giant's real portfolio to date is in-person corporate/community work."
+}

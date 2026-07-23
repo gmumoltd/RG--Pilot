@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RED GIANT | Redefining Brand Experiences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#0c1322",
+                    "on-primary-fixed-variant": "#92001c",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-primary-fixed": "#410007",
+                    "surface-container-high": "#232a3a",
+                    "tertiary-fixed": "#8cf4e8",
+                    "on-secondary": "#3c2f00",
+                    "on-error-container": "#ffdad6",
+                    "on-background": "#dce2f7",
+                    "surface-container-low": "#141b2b",
+                    "primary-fixed": "#ffdad8",
+                    "on-secondary-container": "#342800",
+                    "on-surface": "#dce2f7",
+                    "inverse-on-surface": "#293040",
+                    "surface-tint": "#ffb3b1",
+                    "surface-dim": "#0c1322",
+                    "on-error": "#690005",
+                    "background": "#0c1322",
+                    "on-tertiary": "#003733",
+                    "on-tertiary-container": "#00302c",
+                    "on-surface-variant": "#e4bebc",
+                    "surface-variant": "#2e3545",
+                    "secondary": "#e9c349",
+                    "outline-variant": "#5b403f",
+                    "primary": "#ffb3b1",
+                    "inverse-surface": "#dce2f7",
+                    "tertiary": "#6fd8cc",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-primary": "#680011",
+                    "inverse-primary": "#bb152c",
+                    "surface-container": "#191f2f",
+                    "secondary-fixed": "#ffe088",
+                    "on-secondary-fixed": "#241a00",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "surface-bright": "#323949",
+                    "tertiary-container": "#2fa096",
+                    "on-tertiary-fixed": "#00201d",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#6fd8cc",
+                    "surface-container-lowest": "#070e1d",
+                    "primary-container": "#ff535b",
+                    "on-tertiary-fixed-variant": "#00504a",
+                    "surface-container-highest": "#2e3545",
+                    "error": "#ffb4ab",
+                    "on-primary-container": "#5b000e",
+                    "secondary-container": "#af8d11",
+                    "outline": "#ab8987"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "grid-gutter": "24px",
+                    "section-gap-desktop": "128px",
+                    "base": "8px",
+                    "section-gap-mobile": "64px",
+                    "container-max-width": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-xl-mobile": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0c1322;
+            color: #dce2f7;
+            scroll-behavior: smooth;
+        }
+        .crimson-gradient {
+            background: linear-gradient(135deg, #ff535b 0%, #92001c 100%);
+        }
+        .gold-badge {
+            border: 1px solid #e9c349;
+            background: rgba(233, 195, 73, 0.1);
+            color: #e9c349;
+        }
+        .glass-header {
+            backdrop-filter: blur(12px);
+            background: rgba(12, 19, 34, 0.8);
+        }
+        .card-border {
+            border: 1px solid #2e3545;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-grid-gutter py-4 max-w-container-max-width mx-auto left-1/2 -translate-x-1/2 glass-header border-b border-surface-variant">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">RED GIANT</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary border-b-2 border-primary pb-1 font-label-caps text-label-caps transition-colors duration-300" href="#">Events</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="#">Speakers</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="#">Showcase</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-6 py-3 rounded-lg hover:opacity-90 transition-all scale-95 active:opacity-80">
+            Register Now
+        </button>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-transparent z-10"></div>
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLSXKL_JPO_GxpmoSJxkRIZZLLXJX1yWr-JTvttLnNhA4Opqc2zvIqksKH0QI8u1hsB1SrVA57hRKpN5CBCM7gd73qxKpZnAnb3z7pl6qShEY0Eodp_ZKQSJz-1O-_18URwvAq0xoHMMeIiiFwak-D5xtr9WD0FovK08zpS3XCdfpU1SmL1mmNMnrabyGvT2ZjKl_SB1u0Ealh-vzAb14gxWGb20zfI2bpUCnGzy3oR8XcttbLiaFfqw"/>
+</div>
+<div class="relative z-20 max-w-container-max-width mx-auto px-grid-gutter w-full">
+<div class="max-w-4xl space-y-8">
+<span class="gold-badge font-label-caps text-label-caps px-4 py-2 inline-block">Corporate Conference 2024</span>
+<h1 class="font-headline-xl text-headline-xl text-on-surface uppercase max-w-3xl">
+                    REDEFINING THE FUTURE OF BRAND EXPERIENCES
+                </h1>
+<div class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+<p class="font-headline-md text-headline-md">Oct 24-26, Nairobi</p>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-10 py-5 text-lg rounded-lg shadow-xl shadow-primary-container/20 hover:scale-105 transition-transform">
+                        Reserve VIP Access
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface">
+<div class="max-w-container-max-width mx-auto px-grid-gutter grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-7 space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">About the Event</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Red Giant Media Agency invites you to an exclusive summit dedicated to the evolution of experiential marketing. In a world where digital noise is deafening, physical brand experiences have become the ultimate differentiator. Our 2024 Nairobi conference brings together industry titans to explore the intersection of human psychology, creative technology, and premium storytelling.
+                </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<span class="text-secondary font-headline-lg text-headline-lg">15+</span>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">Keynote Speakers</p>
+</div>
+<div>
+<span class="text-secondary font-headline-lg text-headline-lg">500+</span>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2">Decision Makers</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5">
+<div class="bg-surface-container-low p-8 card-border rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -mr-16 -mt-16 group-hover:scale-110 transition-transform duration-500"></div>
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">workspace_premium</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">The Gold Standard</h3>
+<p class="text-on-surface-variant mb-6">Access curated networking lounges, bespoke gift suites, and private executive roundtables designed for Kenya's media elite.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span class="text-label-caps font-label-caps">Priority Entry</span>
+</li>
+<li class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+<span class="text-label-caps font-label-caps">Concierge Service</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Speakers & Showcase Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-lowest">
+<div class="max-w-container-max-width mx-auto px-grid-gutter">
+<div class="flex justify-between items-end mb-16">
+<div class="max-w-xl">
+<span class="text-primary font-label-caps text-label-caps">The Visionaries</span>
+<h2 class="font-headline-lg text-headline-lg mt-4">Featured Speakers &amp; Innovations</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Speaker Card -->
+<div class="md:col-span-4 bg-surface-container p-0 card-border rounded-xl overflow-hidden group">
+<div class="h-80 overflow-hidden">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2VH3weyBPL-pXlhgLJhke0hLmNlNlW0cRU2m-bm3Il9yZZsuvzctbIjb3Kqr86G5KtwGeDsQBYxGYDu4FdhRf7qlxEPAn-9aMlyHgsqRsAD12EENbkUfE4_Z9DrsGUs_3XTPZJASV6dhLWjt003yYOyoxwDaAThVWyMWTTTyH9sCwAqbbginV_dPmxwbOgst9wVMZEVA7TaRAvmqUrnRNafjevtNIbv5oSKbZ4QvUrOaM7jyV79tvjA"/>
+</div>
+<div class="p-8">
+<span class="text-primary font-label-caps text-label-caps">Strategic Lead</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-1">Amara Okafor</h3>
+<p class="text-on-surface-variant font-body-md">Redefining experiential ROI through data-driven storytelling and cultural resonance.</p>
+</div>
+</div>
+<!-- Showcase Bento Card -->
+<div class="md:col-span-8 relative rounded-xl overflow-hidden group min-h-[400px]">
+<img alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBchfNU4gKF9BCAUYaWRLpJBdVhQW3qm3BQzkZbjtqrnOJ2zURKWFCuIIcSDjMIligZcJpdDm6h8B6ZOc6ZBOK9qIA1LeUN4l210EWXaw3gj_ky0fzcABDb2ZllK2RJPaV7sowy8Ldtet6YzS54gf7_WixqwJqSqjghfi9SILf8_7eFXg9_F4_Nirv-QSq7Z7cDsSKs9IUcCzwNvyiOpRjWJdR5rbh_02wzqj79Y-PzE56K2x_J0VLR2g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-12 flex flex-col justify-end">
+<div class="max-w-md space-y-4">
+<span class="gold-badge px-3 py-1 font-label-caps text-label-caps inline-block">Interactive Experience</span>
+<h3 class="font-headline-lg text-headline-lg text-white">Innovation Showcase</h3>
+<p class="text-white/80">Step into the future with our curated tech pavilion featuring AR-driven activation stations and holographic media displays.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all" href="#">
+                                LEARN MORE <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface">
+<div class="max-w-container-max-width mx-auto px-grid-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="space-y-8 order-2 md:order-1">
+<h2 class="font-headline-lg text-headline-lg">Unmatched Networking</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Forge connections in an environment designed for dialogue. From the opening gala to the closing cocktails, every moment is a curated opportunity to engage with peers.
+                    </p>
+<div class="p-6 bg-surface-container-high border-l-4 border-primary italic text-on-surface">
+                        "The most productive B2B gathering in East Africa. The quality of attendees is simply unparalleled."
+                        <span class="block mt-4 not-italic font-bold text-on-surface-variant">— CEO, Apex Global</span>
+</div>
+</div>
+<div class="order-1 md:order-2 rounded-xl overflow-hidden h-[500px] card-border">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgrxFX9WUFdbgz61d7DEKRnjGi4qulEMaUHUoFx_1QpzCPYoay4Ergwaqk0wPq6oiwGS3Q2-uOxqDGloY9z1jUlSfzHyb6jaJG4qL93GZNwvBoGas-TG-Zujr6l45plUtPTUPHsib54X8y_lbyDyphj02_33ikSA6Uy3wAl9h_ePgniiFj94oCsw346j4v0yBHrorrHmBlLYclO31NVhSU1TK2HIXE7bI2A7gayD3XOc91h4FV3BzVKA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Events Carousel -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-lowest overflow-hidden">
+<div class="max-w-container-max-width mx-auto px-grid-gutter flex justify-between items-center mb-12">
+<h2 class="font-headline-lg text-headline-lg">Past Experiences</h2>
+<div class="flex gap-4">
+<button class="p-3 card-border rounded-full hover:bg-surface-variant transition-colors" onclick="document.getElementById('carousel').scrollBy({left: -400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-3 card-border rounded-full hover:bg-surface-variant transition-colors" onclick="document.getElementById('carousel').scrollBy({left: 400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 px-[calc((100vw-1280px)/2+24px)] overflow-x-auto hide-scrollbar pb-8" id="carousel">
+<div class="min-w-[400px] aspect-video bg-surface-container rounded-xl overflow-hidden card-border group shrink-0">
+<div class="h-full relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A cinematic, low-angle shot of a high-tech corporate gala at night in Nairobi. Glowing architectural light strips in crimson and gold accentuate the modern venue's curves. Well-dressed executives are seen in soft-focus silhouettes, clinking glasses under a starry sky. The aesthetic is ultra-premium, dark, and sophisticated." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCNWwI7FIKFCqq6PRbMmSa1EnRhv65DOwf8GSnjygftg41skugyuo373KRHmI97LJLQwvwAfuxEqwKStg_wC33U2a5-o7al1AZRSzzAeqPMbhTPpE86BAZFGVDwMUFAq9xZTBngSEX8JyFHYDWjfJaD3fxlqk3Lep5QOY6PA1-AuyIK0KWEhNMYSVnUKufhg8XdhXW3rYILsRAqEzOaJLaahMkMMjEeT7OURa8TgKoVGWv082QfV2-n6Q')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-primary">Nairobi 2023</span>
+<h4 class="font-headline-md text-headline-md text-white mt-1">The Media Convergence</h4>
+</div>
+</div>
+</div>
+<div class="min-w-[400px] aspect-video bg-surface-container rounded-xl overflow-hidden card-border group shrink-0">
+<div class="h-full relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="An expansive aerial view of a futuristic brand exhibition hall filled with glowing blue and white digital screens. The floor is a dark, polished surface reflecting the vibrant lights. Professional groups gather around sleek, white minimalist display podiums. The atmosphere is energetic, clean, and technologically advanced, echoing a premium corporate identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSf507M02xH5y1c1uIBhF5EWrlkbpeDA5sTsD0r9toS3gn2zrH-W2pghPqB77HW1mfgIGKRfCFmo9Nh6dtO_vPpzfg0EUVz6g1QVsKUsDFfPHMecHrMU2j-KKoyf7uXHNacIWQv2fS3VkmzEj7aalQkB3aok9p6PbJjkP3agrx1OkR6oaqk34-9UyICDxybeMNss5N_-ZqM2TuaYEWQtaM8w9eBAOzAFlR9k4IGaN07JScmnCK7BuMaQ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-primary">Mombasa 2022</span>
+<h4 class="font-headline-md text-headline-md text-white mt-1">Digital Horizons</h4>
+</div>
+</div>
+</div>
+<div class="min-w-[400px] aspect-video bg-surface-container rounded-xl overflow-hidden card-border group shrink-0">
+<div class="h-full relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A close-up artistic photograph of a gold-leafed award trophy sitting on a black velvet podium. The background is a soft-focus blur of warm stage lights and crimson velvet curtains. The lighting is dramatic and moody, emphasizing the luxury and prestige of the corporate achievement. The overall feel is one of success and high-stakes professionalism." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuBthmq6C5TA28EpoP-mF128xBTHH80yp-gxaedPV8AMGYidGaK5xFfKtGFaQNux6rf-lMUolreLvr26XNUFD9tNApRScusgCyG2y4Fg34JsZI6kU3qUwal7FRwHEne3IFbA4cP1xAOKUKKceg4Y7NXD3T0hsBaV1O4PzAsj5PemED4UjdG1sL0CPiRrZU-dIHckFsd0oxfAQx7m-j9mp4b4uCueJD75JI64nl2g-LzFLME0m5jMmzzA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-primary">Johannesburg 2021</span>
+<h4 class="font-headline-md text-headline-md text-white mt-1">Africa Creative Awards</h4>
+</div>
+</div>
+</div>
+<div class="min-w-[400px] aspect-video bg-surface-container rounded-xl overflow-hidden card-border group shrink-0">
+<div class="h-full relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A medium shot of an executive speaker standing on a curved, futuristic stage with large glowing gold rings suspended from the ceiling. A professional audience is seated in shadow, their faces dimly illuminated by the warm gold and crimson stage lights. The visual focus is on the speaker's confident posture and the elegant, modern stage design of a premium corporate event." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrgjONwjcIr6hW6CCXDVHPxOz78sdB635Ji7E-Cm-iYWLJ21chCryluT7cWVeZR0ybWgQd8kP0cWuA-jqhdO0LnxVpbSjqlsTVM1cwA9UUaTrvMdEoEigrObFDVQimifl6GQNWV-Cckog4Hmp8H-KxG006ePUbIWD7D37pEHqxjwYe1Vo5LYve-gkRDEhEU9G2NDwKcVbCfJVnrEVQxk2N-RmKnZwqpJBhGsAOvwyIj4SwgSDpl7ji9A')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-primary">Lagos 2020</span>
+<h4 class="font-headline-md text-headline-md text-white mt-1">Growth Dynamics</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-section-gap-mobile md:py-section-gap-desktop px-grid-gutter bg-surface-container-lowest border-t border-surface-variant">
+<div class="max-w-container-max-width mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-sm space-y-6">
+<div class="font-headline-md text-headline-md font-bold text-primary">RED GIANT</div>
+<p class="text-on-surface-variant">Leading the charge in experiential marketing and high-stakes media production for Africa's most ambitious brands.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="space-y-4">
+<h5 class="font-label-caps text-label-caps text-on-surface">Explore</h5>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">Upcoming Events</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Showcase</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Speakers</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-caps text-label-caps text-on-surface">Company</h5>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">Press Kit</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Sponsorship</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Contact Sales</a></li>
+</ul>
+</div>
+<div class="space-y-4 col-span-2 md:col-span-1">
+<h5 class="font-label-caps text-label-caps text-on-surface">Legal</h5>
+<ul class="space-y-2 text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-container-max-width mx-auto mt-24 pt-8 border-t border-surface-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant font-body-md text-sm">© 2024 Red Giant Media Agency. All Rights Reserved.</p>
+<div class="flex gap-8">
+<span class="font-label-caps text-label-caps text-on-surface-variant">Nairobi</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Lagos</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">London</span>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth reveal on scroll interaction
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
+        });
+    </script>
+</body></html>

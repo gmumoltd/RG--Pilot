@@ -1,0 +1,33 @@
+{
+    "category": "Corporate & Business Events",
+    "default_domain": "redgiant.co.ke",
+    "subtypes": {
+        "corporate-conference": {
+            "display_name": "Corporate Conference",
+            "required_sections": ["hero", "overview", "agenda", "speakers", "related_events"],
+            "seo": {
+                "title_format": "{title} - Corporate Conference 2026 | Red Giant Kenya",
+                "h1_format": "{title}",
+                "slug_prefix": "conferences"
+            }
+        },
+        "product-launch": {
+            "display_name": "Product Launch",
+            "required_sections": ["hero", "overview", "product_features", "vip_rsvp", "related_events"],
+            "seo": {
+                "title_format": "{title} - Brand Launch | Red Giant Media",
+                "h1_format": "Unveiling: {title}",
+                "slug_prefix": "launches"
+            }
+        },
+        "trade-show-expo": {
+            "display_name": "Trade Show & Expo",
+            "required_sections": ["hero", "overview", "exhibitors", "floorplan", "related_events"],
+            "seo": {
+                "title_format": "{title} - Trade Expo | Red Giant",
+                "h1_format": "{title}",
+                "slug_prefix": "expos"
+            }
+        }
+    }
+}

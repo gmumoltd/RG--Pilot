@@ -1,0 +1,49 @@
+[{
+        "id": "evt-001",
+        "title": "East Africa Tech & AI Summit 2026",
+        "subtype": "corporate-conference",
+        "location": "Nairobi, Kenya",
+        "venue": "Radisson Blu Hotel, Upper Hill",
+        "date": "2026-09-15"
+    },
+    {
+        "id": "evt-002",
+        "title": "Kenya Renewable Energy Forum",
+        "subtype": "corporate-conference",
+        "location": "Mombasa, Kenya",
+        "venue": "Sarova Whitesands Beach Resort",
+        "date": "2026-10-02"
+    },
+    {
+        "id": "evt-003",
+        "title": "NextGen EV Fleet Commercial Launch",
+        "subtype": "product-launch",
+        "location": "Nairobi, Kenya",
+        "venue": "KICC Courtyard",
+        "date": "2026-08-20"
+    },
+    {
+        "id": "evt-004",
+        "title": "Luxury FMCG Brand Experience Launch",
+        "subtype": "product-launch",
+        "location": "Nairobi, Kenya",
+        "venue": "Villa Rosa Kempinski",
+        "date": "2026-11-05"
+    },
+    {
+        "id": "evt-005",
+        "title": "East Africa B2B Manufacturing Expo 2026",
+        "subtype": "trade-show-expo",
+        "location": "Nairobi, Kenya",
+        "venue": "Sarit Expo Centre",
+        "date": "2026-09-28"
+    },
+    {
+        "id": "evt-006",
+        "title": "Kenya Agri-Tech & Supplier Trade Fair",
+        "subtype": "trade-show-expo",
+        "location": "Nakuru, Kenya",
+        "venue": "Nakuru Agricultural Showground",
+        "date": "2026-10-18"
+    }
+]
